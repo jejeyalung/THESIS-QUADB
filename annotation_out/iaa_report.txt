@@ -1,0 +1,52 @@
+INTER-ANNOTATOR AGREEMENT (overlap subset, computed BEFORE adjudication)
+==============================================================================
+Overlap reviews with both labels: 1024 (30.0% of 3408), 12288 category decisions
+
+Overall
+-------
+Krippendorff's alpha (nominal, all 12288 decisions, 4 coders): 0.726 (95% CI [0.706, 0.745], 1000 bootstrap resamples of reviews)
+Mean per-category alpha: 0.717
+Raw agreement on category decisions: 92.8%
+Reviews with identical label sets: 45.7%
+
+Pairwise Cohen's kappa (first annotator - second annotator)
+---------------------------------------------------------
+pair  reviews  pooled_kappa     kappa_95ci  mean_kappa_over_categories  pct_agree  exact_set_match
+ A-B      256         0.800 [0.769, 0.830]                       0.812       94.4             53.1
+ B-C      256         0.710 [0.668, 0.748]                       0.704       92.9             44.9
+ C-D      256         0.745 [0.708, 0.785]                       0.629       93.1             49.6
+ A-D      256         0.640 [0.598, 0.680]                       0.659       90.8             35.2
+
+Per category (alpha across all overlap; kappa and AC1 treat it as first vs second label)
+--------------------------------------------------------------------------------------
+category  prevalence_%  yes_first  yes_second  disagree  pct_agree  kripp_alpha     alpha_95ci  cohen_kappa  gwet_ac1
+     def          19.6        218         183        85       91.7        0.737 [0.678, 0.787]        0.737     0.879
+     dam          14.5        152         145        59       94.2        0.768 [0.709, 0.823]        0.768     0.923
+    perf          13.2        122         149        67       93.5        0.715 [0.642, 0.777]        0.715     0.915
+     pmq          22.6        226         236       122       88.1        0.659 [0.603, 0.711]        0.659     0.817
+     lst          18.3        255         119       150       85.4        0.510 [0.437, 0.578]        0.523     0.791
+     var          26.4        272         269        47       95.4        0.882 [0.847, 0.913]        0.882     0.925
+      mi          11.7        118         122        26       97.5        0.877 [0.828, 0.920]        0.877     0.968
+    auth           2.0         20          20        10       99.0        0.745 [0.578, 0.877]        0.745     0.990
+     pss          32.6        392         275       181       82.3        0.598 [0.546, 0.652]        0.603     0.685
+     del           5.6         69          46        37       96.4        0.659 [0.544, 0.755]        0.660     0.960
+    pack           6.1         76          48        32       96.9        0.725 [0.628, 0.807]        0.726     0.965
+     val          14.6        147         151        70       93.2        0.725 [0.662, 0.787]        0.725     0.909
+
+Reading the numbers: the panel's target is alpha >= 0.80. Interpretive thresholds are not universal
+(James, 2026, Sec. 5.1), so read each value with its 95% CI and the category's prevalence. Kappa and alpha
+can be low for rare categories even when raw agreement is high (the 'kappa paradox'); Gwet's AC1 is
+reported because it is more stable under class imbalance (James, 2026, Sec. 2.7).
+
+Most common category swaps (one annotator chose X, the other chose Y instead)
+---------------------------------------------------------------------------
+  pmq <-> lst: 26 reviews
+  def <-> perf: 23 reviews
+  def <-> dam: 21 reviews
+  lst <-> var: 18 reviews
+  perf <-> pmq: 16 reviews
+  def <-> pmq: 16 reviews
+  perf <-> lst: 14 reviews
+  dam <-> pmq: 13 reviews
+
+Reviews needing adjudication: 556 (54.3% of the overlap). Wrote annotation_out\adjudication.xlsx

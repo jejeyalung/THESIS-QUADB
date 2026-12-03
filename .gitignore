@@ -3,3 +3,4 @@ models/
 __pycache__/
 *.safetensors
 *.pyc
+*_smoke*

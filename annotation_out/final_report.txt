@@ -1,0 +1,21 @@
+FINAL LABELS (after adjudication) vs ORIGINAL
+==================================================
+category  before  after  changed
+     def     710    698       42
+     dam     502    501       27
+    perf     392    415       39
+     pmq     742    753       49
+     lst     822    730       94
+     var     878    875       15
+      mi     379    382        7
+    auth      61     62        3
+     pss    1268   1189       89
+     del     224    227        5
+    pack     251    250        3
+     val     474    487       25
+
+Reviews whose labels changed: 308 of 3408
+Reviews with 2+ labels: 69.4% (before: 72.2%)
+NOTE: 12 reviews now have no category. Decide as a group whether to keep or drop them.
+
+Wrote annotation_out\SentiTaglish_ProductsAndServices_Dissatisfaction_Classification_adjudicated.csv (same columns and row order: point DATA_PATH in the Stage 2 notebooks to it)
